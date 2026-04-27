@@ -1,0 +1,53 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB24A"/>
+      <stop offset="0.55" stop-color="#F06AC3"/>
+      <stop offset="1" stop-color="#3D2F86"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="430" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F2B67"/>
+      <stop offset="1" stop-color="#111735"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#sky)"/>
+  <rect y="430" width="1200" height="270" fill="url(#ground)"/>
+
+  <circle cx="260" cy="205" r="110" fill="#FFEFA6"/>
+  <circle cx="260" cy="205" r="66" fill="#FFF7CF"/>
+
+  <rect x="120" y="485" width="300" height="130" rx="10" fill="#1D356D"/>
+  <rect x="450" y="500" width="300" height="115" rx="10" fill="#203D79"/>
+  <rect x="780" y="480" width="300" height="135" rx="10" fill="#1A3063"/>
+
+  <g stroke="#7BC7FF" stroke-opacity="0.7" stroke-width="4">
+    <path d="M145 513H396"/>
+    <path d="M145 547H396"/>
+    <path d="M145 581H396"/>
+    <path d="M476 527H726"/>
+    <path d="M476 559H726"/>
+    <path d="M476 591H726"/>
+    <path d="M806 508H1056"/>
+    <path d="M806 543H1056"/>
+    <path d="M806 578H1056"/>
+  </g>
+
+  <g stroke="#7BC7FF" stroke-opacity="0.6" stroke-width="3">
+    <path d="M175 493V607"/>
+    <path d="M227 493V607"/>
+    <path d="M279 493V607"/>
+    <path d="M331 493V607"/>
+    <path d="M508 507V607"/>
+    <path d="M560 507V607"/>
+    <path d="M612 507V607"/>
+    <path d="M664 507V607"/>
+    <path d="M840 490V607"/>
+    <path d="M892 490V607"/>
+    <path d="M944 490V607"/>
+    <path d="M996 490V607"/>
+  </g>
+
+  <circle cx="1010" cy="210" r="80" fill="#9CFFE8" fill-opacity="0.18"/>
+  <circle cx="1010" cy="210" r="30" fill="#9CFFE8" fill-opacity="0.5"/>
+</svg>

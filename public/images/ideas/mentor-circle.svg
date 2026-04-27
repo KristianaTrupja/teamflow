@@ -1,0 +1,35 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1A49"/>
+      <stop offset="1" stop-color="#1D0D40"/>
+    </linearGradient>
+    <linearGradient id="line" x1="200" y1="120" x2="980" y2="560" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#78E5FF"/>
+      <stop offset="1" stop-color="#B480FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#bg)"/>
+  <circle cx="600" cy="350" r="250" stroke="#5E9EFF" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="600" cy="350" r="175" stroke="#79F6FF" stroke-opacity="0.35" stroke-width="2"/>
+
+  <path d="M300 210L480 310" stroke="url(#line)" stroke-width="4"/>
+  <path d="M480 310L720 230" stroke="url(#line)" stroke-width="4"/>
+  <path d="M720 230L900 320" stroke="url(#line)" stroke-width="4"/>
+  <path d="M480 310L450 500" stroke="url(#line)" stroke-width="4"/>
+  <path d="M450 500L680 520" stroke="url(#line)" stroke-width="4"/>
+  <path d="M680 520L900 420" stroke="url(#line)" stroke-width="4"/>
+  <path d="M720 230L680 520" stroke="url(#line)" stroke-width="4"/>
+
+  <circle cx="300" cy="210" r="34" fill="#72E8FF"/>
+  <circle cx="480" cy="310" r="44" fill="#FFC46A"/>
+  <circle cx="720" cy="230" r="38" fill="#8EC8FF"/>
+  <circle cx="900" cy="320" r="32" fill="#FF92D7"/>
+  <circle cx="450" cy="500" r="36" fill="#79FFBF"/>
+  <circle cx="680" cy="520" r="40" fill="#B489FF"/>
+  <circle cx="900" cy="420" r="30" fill="#FFE68D"/>
+
+  <circle cx="600" cy="350" r="62" fill="#E7F6FF" fill-opacity="0.2"/>
+  <circle cx="600" cy="350" r="28" fill="#E7F6FF"/>
+</svg>

@@ -1,0 +1,67 @@
+<svg width="960" height="960" viewBox="0 0 960 960" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(480 480) rotate(90) scale(470)">
+      <stop stop-color="#1A2857"/>
+      <stop offset="0.62" stop-color="#121935"/>
+      <stop offset="1" stop-color="#0A0E1E"/>
+    </radialGradient>
+    <radialGradient id="pulse" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(480 480) rotate(90) scale(280)">
+      <stop stop-color="#66FFF6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#66FFF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="202" y1="192" x2="770" y2="774" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6DE9FF"/>
+      <stop offset="0.52" stop-color="#7B8DFF"/>
+      <stop offset="1" stop-color="#D169FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="960" rx="28" fill="url(#bg)"/>
+  <rect width="960" height="960" rx="28" fill="url(#pulse)"/>
+
+  <g opacity="0.55" stroke="#89A8FF" stroke-width="1">
+    <path d="M120 200H840"/>
+    <path d="M120 280H840"/>
+    <path d="M120 360H840"/>
+    <path d="M120 440H840"/>
+    <path d="M120 520H840"/>
+    <path d="M120 600H840"/>
+    <path d="M120 680H840"/>
+    <path d="M120 760H840"/>
+    <path d="M200 120V840"/>
+    <path d="M280 120V840"/>
+    <path d="M360 120V840"/>
+    <path d="M440 120V840"/>
+    <path d="M520 120V840"/>
+    <path d="M600 120V840"/>
+    <path d="M680 120V840"/>
+    <path d="M760 120V840"/>
+  </g>
+
+  <g stroke="url(#ring)" stroke-width="2.4">
+    <circle cx="480" cy="480" r="292"/>
+    <circle cx="480" cy="480" r="232"/>
+    <circle cx="480" cy="480" r="170"/>
+    <circle cx="480" cy="480" r="108"/>
+  </g>
+
+  <g stroke="url(#ring)" stroke-width="1.8">
+    <path d="M188 480H772"/>
+    <path d="M480 188V772"/>
+    <path d="M284 284L676 676"/>
+    <path d="M676 284L284 676"/>
+  </g>
+
+  <g fill="#A6F8FF">
+    <circle cx="480" cy="188" r="7"/>
+    <circle cx="480" cy="772" r="7"/>
+    <circle cx="188" cy="480" r="7"/>
+    <circle cx="772" cy="480" r="7"/>
+    <circle cx="284" cy="284" r="6"/>
+    <circle cx="676" cy="284" r="6"/>
+    <circle cx="284" cy="676" r="6"/>
+    <circle cx="676" cy="676" r="6"/>
+    <circle cx="480" cy="480" r="34"/>
+    <circle cx="480" cy="480" r="13" fill="#F4FDFF"/>
+  </g>
+</svg>

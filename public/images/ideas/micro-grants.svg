@@ -1,0 +1,36 @@
+<svg width="1200" height="700" viewBox="0 0 1200 700" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="700" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0E3D66"/>
+      <stop offset="0.52" stop-color="#2B1E74"/>
+      <stop offset="1" stop-color="#1A1046"/>
+    </linearGradient>
+    <linearGradient id="coin" x1="360" y1="360" x2="760" y2="640" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFE78E"/>
+      <stop offset="1" stop-color="#F6B94A"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="700" fill="url(#bg)"/>
+
+  <circle cx="300" cy="200" r="75" fill="#6CFFF4" fill-opacity="0.18"/>
+  <circle cx="930" cy="170" r="95" fill="#A078FF" fill-opacity="0.2"/>
+
+  <ellipse cx="560" cy="585" rx="260" ry="52" fill="#080E2F" fill-opacity="0.45"/>
+
+  <ellipse cx="470" cy="520" rx="120" ry="32" fill="url(#coin)"/>
+  <ellipse cx="470" cy="500" rx="120" ry="32" fill="#FFDE76"/>
+  <ellipse cx="470" cy="470" rx="120" ry="32" fill="#FFD65F"/>
+  <ellipse cx="470" cy="440" rx="120" ry="32" fill="#FFC94C"/>
+
+  <ellipse cx="640" cy="560" rx="105" ry="28" fill="url(#coin)"/>
+  <ellipse cx="640" cy="540" rx="105" ry="28" fill="#FFD86D"/>
+  <ellipse cx="640" cy="512" rx="105" ry="28" fill="#FFC94C"/>
+
+  <path d="M830 470L900 340L970 470H930V560H870V470H830Z" fill="#FF8C6F"/>
+  <rect x="846" y="360" width="108" height="58" rx="16" fill="#84D9FF"/>
+  <circle cx="900" cy="390" r="18" fill="#F2FAFF"/>
+
+  <path d="M400 285H790" stroke="#77E4FF" stroke-opacity="0.55" stroke-width="3" stroke-dasharray="12 10"/>
+  <path d="M420 245H760" stroke="#77E4FF" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="10 12"/>
+</svg>

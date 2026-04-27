@@ -1,0 +1,80 @@
+<svg width="1400" height="920" viewBox="0 0 1400 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="154" y1="78" x2="1254" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#05081B"/>
+      <stop offset="0.52" stop-color="#101C3A"/>
+      <stop offset="1" stop-color="#1A0A33"/>
+    </linearGradient>
+    <radialGradient id="coreGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 438) rotate(90) scale(390 640)">
+      <stop stop-color="#40F9FF" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#40F9FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ringGrad" x1="410" y1="182" x2="978" y2="748" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67A4FF"/>
+      <stop offset="0.58" stop-color="#5DFFDE"/>
+      <stop offset="1" stop-color="#B078FF"/>
+    </linearGradient>
+    <linearGradient id="lineGrad" x1="700" y1="120" x2="700" y2="842" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6AF3FF" stop-opacity="0"/>
+      <stop offset="0.45" stop-color="#6AF3FF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#6AF3FF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="920" rx="26" fill="url(#bgGrad)"/>
+  <rect width="1400" height="920" rx="26" fill="url(#coreGlow)"/>
+
+  <g opacity="0.35">
+    <path d="M120 200H1280" stroke="#87A8FF" stroke-opacity="0.4"/>
+    <path d="M120 280H1280" stroke="#87A8FF" stroke-opacity="0.4"/>
+    <path d="M120 360H1280" stroke="#87A8FF" stroke-opacity="0.4"/>
+    <path d="M120 440H1280" stroke="#87A8FF" stroke-opacity="0.4"/>
+    <path d="M120 520H1280" stroke="#87A8FF" stroke-opacity="0.4"/>
+    <path d="M120 600H1280" stroke="#87A8FF" stroke-opacity="0.4"/>
+    <path d="M120 680H1280" stroke="#87A8FF" stroke-opacity="0.4"/>
+    <path d="M120 760H1280" stroke="#87A8FF" stroke-opacity="0.4"/>
+    <path d="M260 140V820" stroke="#87A8FF" stroke-opacity="0.35"/>
+    <path d="M420 140V820" stroke="#87A8FF" stroke-opacity="0.35"/>
+    <path d="M580 140V820" stroke="#87A8FF" stroke-opacity="0.35"/>
+    <path d="M740 140V820" stroke="#87A8FF" stroke-opacity="0.35"/>
+    <path d="M900 140V820" stroke="#87A8FF" stroke-opacity="0.35"/>
+    <path d="M1060 140V820" stroke="#87A8FF" stroke-opacity="0.35"/>
+    <path d="M1220 140V820" stroke="#87A8FF" stroke-opacity="0.35"/>
+  </g>
+
+  <g opacity="0.95">
+    <circle cx="700" cy="460" r="272" stroke="url(#ringGrad)" stroke-width="2.5"/>
+    <circle cx="700" cy="460" r="214" stroke="url(#ringGrad)" stroke-width="2"/>
+    <circle cx="700" cy="460" r="164" stroke="url(#ringGrad)" stroke-width="1.6"/>
+    <circle cx="700" cy="460" r="112" stroke="url(#ringGrad)" stroke-width="1.6"/>
+  </g>
+
+  <path d="M700 118V842" stroke="url(#lineGrad)" stroke-width="3"/>
+  <path d="M338 460H1062" stroke="url(#lineGrad)" stroke-width="3"/>
+
+  <g opacity="0.8">
+    <circle cx="700" cy="460" r="64" fill="#83F9FF" fill-opacity="0.16"/>
+    <circle cx="700" cy="460" r="33" fill="#83F9FF" fill-opacity="0.45"/>
+    <circle cx="700" cy="460" r="10" fill="#E6FDFF"/>
+  </g>
+
+  <g stroke="url(#ringGrad)" stroke-opacity="0.85" stroke-width="1.4">
+    <path d="M700 248L780 294L780 388L700 434L620 388L620 294L700 248Z"/>
+    <path d="M700 488L760 524L760 592L700 628L640 592L640 524L700 488Z"/>
+    <path d="M530 410L584 442L584 504L530 536L476 504L476 442L530 410Z"/>
+    <path d="M870 410L924 442L924 504L870 536L816 504L816 442L870 410Z"/>
+  </g>
+
+  <g fill="#8CEFFF">
+    <circle cx="620" cy="294" r="4"/>
+    <circle cx="780" cy="294" r="4"/>
+    <circle cx="620" cy="388" r="4"/>
+    <circle cx="780" cy="388" r="4"/>
+    <circle cx="476" cy="442" r="3.5"/>
+    <circle cx="924" cy="442" r="3.5"/>
+    <circle cx="476" cy="504" r="3.5"/>
+    <circle cx="924" cy="504" r="3.5"/>
+    <circle cx="640" cy="592" r="3.5"/>
+    <circle cx="760" cy="592" r="3.5"/>
+  </g>
+</svg>
